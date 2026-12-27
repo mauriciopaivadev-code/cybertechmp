@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CyberTech MP | Sistemas para o seu negócio</title>
+<meta name="description" content="Sistemas para academias de artes marciais, lanchonetes e restaurantes.">
+<link rel="icon" href="img/emblema.png">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ===== CABEÇALHO ===== -->
+<header class="w"><b><img src="img/emblema.png" alt="">CyberTech MP</b><a class="btn wa" data-msg="Olá! Vim pelo site e quero saber mais.">Falar no WhatsApp</a></header>
+<main class="w">
+<!-- ===== TOPO: título e texto principal ===== -->
+<section class="hero">
+<div><h1>Seu negócio organizado em um só sistema</h1>
+<p>Sistemas prontos para academias de artes marciais, lanchonetes e restaurantes. Escolha o seu e contrate direto comigo pelo WhatsApp.</p>
+<a class="btn" href="#sistemas">Ver sistemas e valores</a></div>
+<div id="vitrine"></div>
+</section>
+<!-- ===== LISTA DE SISTEMAS (preenchida pelo config.js) ===== -->
+<section id="sistemas"><h2>Sistemas disponíveis</h2><div class="grid" id="lista"></div></section>
+<!-- ===== COMO CONTRATAR ===== -->
+<section class="passos" id="contratar"><h2>Como contratar</h2><ol>
+<li>Escolha o sistema e veja os detalhes e as fotos.</li>
+<li>Defina o plano: valor único ou mensal.</li>
+<li>Chame no WhatsApp para fazer o pagamento e receber o sistema.</li></ol></section>
+</main>
+<!-- ===== RODAPÉ ===== -->
+<footer>
+<div class="w chamada"><h2>Vamos organizar o seu negócio?</h2><a class="btn wa" data-msg="Olá! Quero um sistema para o meu negócio.">Quero meu sistema</a></div>
+<div class="w cols">
+<div><img src="img/logo.png" alt="CyberTech MP"><p>Sistemas para academias de artes marciais, lanchonetes e restaurantes.</p></div>
+<div><h3>Navegação</h3><a href="#sistemas">Sistemas e valores</a><a href="#contratar">Como contratar</a><a href="#">Voltar ao topo</a></div>
+<div><h3>Atendimento</h3><a class="wa" data-msg="Olá! Tenho uma dúvida sobre os sistemas.">Tirar dúvidas no WhatsApp</a><a class="wa" data-msg="Olá! Gostaria de ver uma demonstração.">Pedir uma demonstração</a></div>
+</div>
+<div class="w fim">© <span id="ano"></span> CyberTech MP</div>
+</footer>
+<!-- ===== JANELA DO SISTEMA ===== -->
+<dialog id="detalhe" aria-labelledby="titulo"></dialog>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

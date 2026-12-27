@@ -1,0 +1,7 @@
+ONDE ALTERAR
+- Numero, sistemas, precos e beneficios: config.js
+- Textos do topo, passos e rodape: index.html
+- Cores e visual: style.css
+- script.js: nao precisa mexer
+- Imagens: pasta fotos
+Imagens: .jpg, .jpeg ou .png (extensao em minusculas)
