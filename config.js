@@ -4,7 +4,7 @@
    ========================================================= */
 
 /* 1. SEU WHATSAPP: 55 + DDD + número, só dígitos */
-const WHATSAPP = "5588999999999";
+const WHATSAPP = "5588999521477";
 
 /* 2. SEUS SISTEMAS
    Para criar um novo: copie um bloco inteiro, de { até }, cole depois
