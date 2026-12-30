@@ -30,6 +30,14 @@ const PRODUTOS = [
     mensal: "R$ 69,90",
     adesao: "R$ 150",
     itens:  ["Cardápio digital", "Registro de pedidos", "Acompanhamento do preparo", "Resumo de vendas"]
+  },
+
+  { /* ----- FREELANCER (preço único, sem planos) ----- */
+    pasta:  "freelancer",
+    nome:   "Aplicativos Sob Encomenda (Freelancer)",
+    resumo: "Aplicações básicas para celular ou Windows.",
+    preco:  "R$ 70",
+    itens:  ["Aplicativo para celular", "Programa para Windows", "Controle de estoque", "Controle de dados"]
   }
 
 ];

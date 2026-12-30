@@ -5,7 +5,9 @@ const zap = m => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`;
 document.querySelectorAll(".wa").forEach(a=>{a.href=zap(a.dataset.msg);a.target="_blank";a.rel="noopener"});
 
 /* ===== PLANOS E MENSAGEM ENVIADA NO WHATSAPP ===== */
-const planosDe=p=>[
+const planosDe=p=>p.preco?[ // serviço com um preço só
+ {id:"unico", nome:"Serviço freelancer", preco:p.preco, detalhe:"Aplicação básica para celular ou Windows.", resumo:p.preco, sim:p.itens, nao:[]}
+]:[
  {id:"unico", nome:"Valor único", preco:p.unico, detalhe:`Pagamento uma única vez, em até ${PARCELAS} no cartão.`,
   resumo:`${p.unico}, pagamento único`,
   sim:BENEFICIOS.unico.inclui, nao:BENEFICIOS.unico.naoInclui},
@@ -13,9 +15,9 @@ const planosDe=p=>[
   resumo:`adesão de ${p.adesao} na contratação; ${p.mensal}/mês a partir do mês seguinte`,
   sim:BENEFICIOS.mensal.inclui, nao:BENEFICIOS.mensal.naoInclui}
 ];
-const contratar=(pl,sis)=>zap(`Olá! Quero contratar um sistema.\nSistema: ${sis}\nPlano: ${pl.nome} (${pl.resumo})`);
-const link=(pl,sis)=>`<a class="btn" target="_blank" rel="noopener" href="${contratar(pl,sis)}">Contratar plano ${pl.nome.toLowerCase()}</a>`;
-const valoresDe=p=>`<span class="valores"><span><small>Valor único</small><b>${p.unico}</b><small>até ${PARCELAS} no cartão</small></span><span><small>Mensal</small><b>${p.mensal}</b><small>por mês, a partir do 2º mês. Na contratação, só a adesão de ${p.adesao}</small></span></span>`;
+const contratar=(pl,sis)=>zap(pl.nome==="Serviço freelancer"?`Olá! Quero contratar um serviço freelancer.\nServiço: ${sis}\nValor: ${pl.resumo}`:`Olá! Quero contratar um sistema.\nSistema: ${sis}\nPlano: ${pl.nome} (${pl.resumo})`);
+const link=(pl,sis)=>`<a class="btn" target="_blank" rel="noopener" href="${contratar(pl,sis)}">${pl.nome==="Serviço freelancer"?"Contratar serviço":"Contratar plano "+pl.nome.toLowerCase()}</a>`;
+const valoresDe=p=>p.preco?`<span class="valores"><span style="grid-column:1/-1"><small>Serviço freelancer</small><b>${p.preco}</b></span></span>`:`<span class="valores"><span><small>Valor único</small><b>${p.unico}</b><small>até ${PARCELAS} no cartão</small></span><span><small>Mensal</small><b>${p.mensal}</b><small>por mês, a partir do 2º mês. Na contratação, só a adesão de ${p.adesao}</small></span></span>`;
 
 /* ===== MOLDURAS DE NOTEBOOK E CELULAR ===== */
 const FORMATOS=["jpg","jpeg","png"];
